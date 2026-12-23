@@ -1,0 +1,4 @@
+PassengerId,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked
+1001,1,"Example, Mrs. Sara",female,30,0,0,50,S
+1002,3,"Example, Mr. Alex",male,25,0,0,8,S
+1003,3,"Example, Dr. New Passenger",male,,0,0,,

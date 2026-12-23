@@ -1,0 +1,30 @@
+# Local environments and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+build/
+dist/
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Passenger-level data stay local; keep the directory structure.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# These plots encode missingness one passenger at a time.
+/reports/figures/01_missing_heatmap.png
+/reports/figures/step3_missing.png

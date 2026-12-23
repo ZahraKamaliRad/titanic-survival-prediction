@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#167C80"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EAF1F5"
+textColor = "#142D42"
+font = "sans-serif"
+headingFontSizes = ["36px", "28px", "22px", "18px", "16px", "14px"]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 600
+paddingTop = "0.75rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#167C80", "#56778D", "#B7791F", "#7F638E"]
+
+[browser]
+gatherUsageStats = false
